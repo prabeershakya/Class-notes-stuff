@@ -569,3 +569,21 @@ phishing  attacks, internal threats, system mis-configurations
 
 
 https ://github.com/cisagov/cset/releases
+
+------
+
+# [ Coursework Guideline ]
+
+choose a field (bank, tele-communication, etc)
+name a company in the field
+Start with Sec D in the table (A3 Digital Mind Map)
+e. using NIST 2.0 CSF (A3 Information Security
+Maturity Model) (Excel)
+f. Business Impact Analysis, Data flow diagram . DREAD calucltaion
+g. Risk Register according to DREAD (Excel). 
+h. "A4 Policy Leaflet"  leaflet for each ["email usage policy", "Email Security Policy", "Password Management Policy"]. 
+
+Make Assignment as a overview and not point wise / task wise.
+
+
+Policy , Process,  gap between them is called auditing

@@ -113,6 +113,9 @@ Systemcall
 interface between user space application and kernel. 
 
 
+argc = command line argument count
+argv = command line argument variables
+
 
 ## Pwndbg Commands
 ```python
@@ -153,6 +156,8 @@ x/bs address
 These create space for local variables or arguments. Creates Stack Frame
 
 leave -> destroys the stack frame
+
+
 
 
 
@@ -214,4 +219,8 @@ system_call is a function
 L => after selecting the variable, change the name of the undefined variable
 Ctrl + L => Change the data type, used when ghidra cannot find data type.
 
+
+
+
+-----
 
