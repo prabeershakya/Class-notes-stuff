@@ -202,6 +202,9 @@ TGT = ticket granting service
 | **TCP 445**     | SMB                     | File sharing and remote administration            | Exploits (e.g., **EternalBlue**), **SMB relay attacks**, and credential theft                         |
 | **TCP 636**     | LDAPS                   | Secure LDAP (encrypted)                           | AD structure exposure (if misconfigured) and certificate-based attacks (e.g., **AD CS exploitation**) |
 
+## Lightweight Directory Access Protocol (LDAP)
+
+
 # Commands
 ``` Shell
 ldapsearch -x -H <server-ip> -s base
@@ -212,3 +215,29 @@ ldapsearch -x -H <server-ip> -s base
 
 
 ```
+
+## Proxy Chains
+Chains multiple proxies together so, each node of the chain can't see the source IP address and for overall anonymity. Mostly used during pentest or users wanting privacy by routing traffic through "**TOR**".
+
+### Configuration
+Configuration file for Proxy Chains is located in ```/etc/Proxychains.conf```. Default Configuration file routes traffic through "**sock4 127.0.0.1 9050**"
+
+
+## What is Endpoint Detection & Response
+**EDR** is a solution/software that monitors endpoint activity, detects suspicious behaviors and helps security teams investigate and respond to threats in real time. Endpoint refers to company assets like laptop, PC, server and mobile devices. which serve as an entry point to attackers, protecting them is critical for reducing risk of cyber attacks. 
+
+This solution/software relies on behavioral analysis and contextual signals, rather than traditional antivirus software which detect's with known signatures.
+
+### How does EDR Work?
+Tipical Lifecycle of EDR helps security teams monitor endpoints, identify threats and respond quickly. The process connects visible actions into four stages:
+
+1. Continuous Monitoring:
+	Monitor all the processes, file changes, network connection and user behavior. Helps determine normal activity and foundation for detecting abnormal activity.
+
+2. Detection:
+	Detect abnormal activity, file changes, uncommon network connections and user behavior. helps uncover known threats and advance threats.
+
+3. Investigation: After detection, check logs, timestamps, activity.
+
+4. Response: Block, Prune, stop the malicious process, user, file, activity.
+

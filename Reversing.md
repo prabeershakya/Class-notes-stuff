@@ -214,13 +214,13 @@ system_call is a function
       
       
 
-## Keybind's 
+## Keybind
 
 L => after selecting the variable, change the name of the undefined variable
+
 Ctrl + L => Change the data type, used when ghidra cannot find data type.
 
+Ctrl + Shift + G => Patch program instruction, variables and checks.
 
-
-
------
+";" => add inline comment in pseudo code.
 
